@@ -10,7 +10,7 @@ public class MenüTabanlıUygulama {
             System.out.println(" 1.Profil Bilgilerini Göster ");
             System.out.println(" 2. Ayarlar ");
             System.out.println(" 0. Güvenli Çıkış ");
-            System.out.print(" Seçiminizz: ");
+            System.out.print(" Seçiminiz: ");
 
             secim = oku.nextInt();
 
