@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Ders1.iml" filepath="$PROJECT_DIR$/Ders1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Gun2/Gun2.iml" filepath="$PROJECT_DIR$/Gun2/Gun2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Gun3/Gun3.iml" filepath="$PROJECT_DIR$/Gun3/Gun3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Gun4/Gun4.iml" filepath="$PROJECT_DIR$/Gun4/Gun4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Gun5/Gun5.iml" filepath="$PROJECT_DIR$/Gun5/Gun5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Gun6/Gun6.iml" filepath="$PROJECT_DIR$/Gun6/Gun6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Gun7/Gun7.iml" filepath="$PROJECT_DIR$/Gun7/Gun7.iml" />
+    </modules>
+  </component>
+</project>
